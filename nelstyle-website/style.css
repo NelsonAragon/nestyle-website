@@ -1,0 +1,139 @@
+body {
+  margin: 0;
+  background-color: #000;
+  color: #fff;
+  font-family: 'Playfair Display', serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  position: fixed;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  border-bottom: 1px solid #fff;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.8em;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid #fff;
+  padding: 8px 15px;
+  transition: 0.3s;
+  border-radius: 5px;
+}
+
+.navbar a:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+.section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 100px 20px;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+.section h2 {
+  font-size: 2.5em;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #fff;
+  padding-bottom: 10px;
+}
+
+.btn {
+  border: 1px solid #fff;
+  padding: 10px 25px;
+  background: none;
+  color: #fff;
+  font-size: 1.2em;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+.catalogo {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.item {
+  border: 1px solid #fff;
+  padding: 20px;
+  width: 220px;
+  transition: 0.3s;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(255,255,255,0.2);
+}
+
+.item img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.item:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 20px rgba(255,255,255,0.4);
+}
+
+.chat textarea {
+  width: 300px;
+  height: 100px;
+  margin-top: 15px;
+}
+
+.chat button {
+  border: 1px solid #fff;
+  background: none;
+  color: #fff;
+  padding: 8px 15px;
+  cursor: pointer;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+.chat button:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+.socials i {
+  margin: 0 10px;
+  font-size: 1.5em;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.socials i:hover {
+  color: #bbb;
+}
